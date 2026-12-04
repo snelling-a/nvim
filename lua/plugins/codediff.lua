@@ -8,7 +8,8 @@ vim.pack.add({
 			vim.cmd.packadd("codediff.nvim")
 			vim.cmd.packadd("nui.nvim")
 			require("codediff").setup({
-				diff = { compact = true, ignore_trim_whitespace = true },
+				diff = { compact = true, disable_inlay_hints = true, ignore_trim_whitespace = true },
+				explorer = { focus_on_select = true, view_mode = "tree" },
 			})
 			vim.cmd.CodeDiff(opts.fargs)
 		end, { nargs = "*" })
